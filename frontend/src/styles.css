@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #09090b;
+    color: #fafafa;
+    font-family: "Plus Jakarta Sans", Inter, system-ui, -apple-system, sans-serif;
+    min-height: 100%;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible {
+    outline: 2px solid #10b981;
+    outline-offset: 2px;
+  }
+}
+
+.kobra-card {
+  background-color: #111114;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.kobra-border {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes kobraFeedFlash {
+  0% {
+    background-color: rgba(16, 185, 129, 0.22);
+    transform: translateY(-6px);
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.animate-feed-entry {
+  animation: kobraFeedFlash 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes checkDraw {
+  0% {
+    stroke-dashoffset: 64;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-check-draw {
+  stroke-dasharray: 64;
+  stroke-dashoffset: 64;
+  animation: checkDraw 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards;
+}
+
+@keyframes scalePop {
+  0% {
+    transform: scale(0.84);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-scale-pop {
+  animation: scalePop 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-feed-entry,
+  .animate-check-draw,
+  .animate-scale-pop {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
+    opacity: 1 !important;
+  }
+}

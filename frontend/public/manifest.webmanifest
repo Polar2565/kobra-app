@@ -1,0 +1,23 @@
+{
+  "name": "Kobra",
+  "short_name": "Kobra",
+  "description": "CRM operativo de cobranza automatizada y control de acceso digital en tiempo real.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090B",
+  "theme_color": "#09090B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "brand/kobra-app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "brand/favicon.svg",
+      "sizes": "32x32",
+      "type": "image/svg+xml"
+    }
+  ]
+}
